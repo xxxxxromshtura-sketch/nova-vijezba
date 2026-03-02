@@ -18,10 +18,11 @@ public void setBrzina(double brzina) {
      this.brzina = brzina;
 }
 public String ispisiPodatke (){
-     return "";
+     return ("Vozilo marke: " + marka + " ide brzinom: " + brzina );
 }
 @Override
     public void ubrzaj(double ubrzanje){
         this.brzina = this.brzina + ubrzanje;}
+
 
     }
